@@ -73,6 +73,7 @@
 | `v4f` | DeepSeek V4 Flash 0731を使用します |
 | `v4.1f` | DeepSeek V4.1 Flash 1017を使用します |
 | `nova` | Amazon Nova Microを使用します |
+| `ergo` | Amazon Ergoを使用します |
 | `haiku` | Claude Haiku 5.5を使用します |
 | `mercury` | Mercury 2.5を使用します |
 | `2.5` | Gemini 2.5 Flashを使用します |
