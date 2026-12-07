@@ -69,6 +69,7 @@
 | `grok` | Grok 4.3 を使用します |
 | `inkling` | Inkling 2 Small を使用します |
 | `qwen3` | Qwen3-30B-A3Bを使用します |
+| `qwen4` | Qwen4-35B-A3Bを使用します |
 | `r1` | DeepSeek R1 distill Llama 70Bを使用します |
 | `v4f` | DeepSeek V4 Flash 0731を使用します |
 | `v4.1f` | DeepSeek V4.1 Flash 1017を使用します |
